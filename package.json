@@ -1,0 +1,23 @@
+{
+  "name": "@gasolinaradar/irve-collector",
+  "version": "0.1.0",
+  "description": "Collector for the French national EV charging points registry (IRVE) returning normalized EV stations",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "LEGAL.md", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gasolinaradar/irve-collector.git"
+  },
+  "scripts": { "test": "node --test test/collector.test.js" },
+  "keywords": ["irve", "ev", "charging", "stations", "france", "collector"],
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "dependencies": {
+    "axios": "^1.20.0",
+    "csv-parse": "^7.0.3"
+  }
+}
